@@ -1,0 +1,6 @@
+{
+  "name": "Apex Run",
+  "description": "Realistic 3D city sports car racing game with touch steering, gas, brake, nitro boost, traffic, obstacles, collisions, score, and speed display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Apex Run</string>
+    <string name="game_subtitle">3D CITY HIGHWAY RACER</string>
+    <string name="action_play">RACE</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_pause">Pause game</string>
+    <string name="action_camera">Switch camera angle</string>
+    <string name="action_audio_on">Mute audio</string>
+    <string name="action_audio_off">Unmute audio</string>
+    <string name="action_steer_left">Steer left</string>
+    <string name="action_steer_right">Steer right</string>
+    <string name="action_gas">Accelerate</string>
+    <string name="action_brake">Brake</string>
+    <string name="action_nitro">Nitro boost</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_kmh">KM/H</string>
+    <string name="label_nitro">NITRO</string>
+    <string name="label_distance">DIST</string>
+    <string name="label_top_speed">TOP</string>
+    <string name="label_near_misses">NEAR MISS</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_crashed">WRECKED</string>
+    <string name="label_new_record">NEW RECORD</string>
+    <string name="label_select_paint">PAINT</string>
+    <string name="label_hint_controls">STEER LEFT/RIGHT · GAS · BRAKE · NITRO</string>
+    <string name="gear_label">G</string>
+</resources>
